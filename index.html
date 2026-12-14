@@ -36,7 +36,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:40px}
 </header>
 
 <h2>À propos</h2>
-<p>Je termine ma licence de géographie à l’Université de Lomé, avec une spécialisation en cartographie et télédétection. Je travaille surtout avec QGIS et je me forme à Python pour automatiser les tâches géomatiques.</p>
+<p>Je termine ma licence de géographie à l’Université de Lomé, avec une spécialisation en cartographie et télédétection. Je travaille surtout avec QGIS et je me forme à Python pour automatiser les tâches géomatiques. Je conçois aussi des formulaires de collecte de terrain, utilisables sur mobile.</p>
 <p>Ce qui m’intéresse : utiliser la carte pour répondre à des problèmes concrets (eau, inondations, assainissement, aménagement). Je cherche des missions et des stages, au Togo comme à l’international.</p>
 
 <h2>Projets</h2>
@@ -68,7 +68,21 @@ footer{color:var(--mut);font-size:.85rem;margin-top:40px}
 </div>
 
 <div class="card">
-<h3>3. Assainissement et gestion des déchets <span style="font-weight:normal;color:var(--mut)">(en préparation)</span></h3>
+<h3>3. Collecte de terrain : formulaire d’enquête sur les commerces</h3>
+<p class="sub" style="margin:0 0 6px">Un formulaire organisé en quatre groupes :</p>
+<ul class="tags" style="margin-bottom:10px"><li>Identification · Caractéristiques · Gestion et contact · Documentation</li></ul>
+<p class="sub" style="margin:0 0 6px">16 champs de saisie :</p>
+<ul class="tags"><li>id</li><li>nom</li><li>categorie</li><li>sous_categorie</li><li>telephone</li><li>site_web</li><li>courriel</li><li>type</li><li>statut</li><li>existence</li><li>etat</li><li>activite</li><li>responsable</li><li>telephone_responsable</li><li>photo</li><li>observation</li></ul>
+<dl>
+<dt>Problème</dt><dd>Recenser les commerces d’une commune de façon claire et uniforme, avec des informations faciles à saisir sur le terrain.</dd>
+<dt>Méthode</dt><dd>Création d’une couche « Commerces » dans QGIS avec 16 champs, puis d’un formulaire de saisie construit avec le formulaire d’attributs par glisser-déplacer, organisé en quatre groupes. Des listes de choix limitent les erreurs de saisie, et un champ photo permet de documenter chaque commerce.</dd>
+<dt>Résultat</dt><dd>Un formulaire structuré, conçu pour une saisie rapide et homogène sur le terrain, y compris sur mobile.</dd>
+<dt>Outils</dt><dd>QGIS (couche vectorielle, formulaire d’attributs), collecte sur mobile</dd>
+</dl>
+</div>
+
+<div class="card">
+<h3>4. Assainissement et gestion des déchets <span style="font-weight:normal;color:var(--mut)">(en préparation)</span></h3>
 <dl>
 <dt>Objectif</dt><dd>Cartographier l’accès aux points de collecte et d’assainissement à Lomé, et repérer les zones mal desservies.</dd>
 <dt>Où j’en suis</dt><dd>Les données disponibles en ligne sont très limitées pour Lomé. La carte sera ajoutée dès que la base de points sera constituée.</dd>
@@ -77,7 +91,12 @@ footer{color:var(--mut);font-size:.85rem;margin-top:40px}
 
 <h2>Compétences</h2>
 <ul class="tags">
-<li>QGIS</li><li>Télédétection (Landsat, NDVI)</li><li>Cartographie</li><li>Python (QGIS, GDAL)</li><li>GeoServer</li><li>GeoNode</li><li>Lizmap</li><li>Collecte de terrain</li><li>Gestion de projet</li>
+<li>QGIS</li><li>Télédétection (Landsat, NDVI)</li><li>Cartographie</li><li>Python (QGIS, GDAL)</li><li>GeoServer</li><li>GeoNode</li><li>Lizmap / LizPack</li><li>Collecte de terrain et formulaires (QGIS, QField)</li><li>Gestion de projet</li>
+</ul>
+
+<h2>Expérience</h2>
+<ul>
+<li><strong>Stagiaire analyste et programmeur en géomatique</strong>, DKOM GROUP (département Géodonnées) : stage de trois mois (août à octobre 2026), puis deux mois comme employé du département. Mise en place de cartes web avec LizPack et Lizmap, collecte de données de terrain avec QField.</li>
 </ul>
 
 <h2>Formations</h2>

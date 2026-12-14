@@ -36,7 +36,7 @@ footer{color:var(--mut);font-size:.85rem;margin-top:40px}
 </header>
 
 <h2>About</h2>
-<p>I am finishing my bachelor’s degree in geography at the University of Lomé, specializing in cartography and remote sensing. I work mainly with QGIS and I am training in Python to automate geomatics tasks.</p>
+<p>I am finishing my bachelor’s degree in geography at the University of Lomé, specializing in cartography and remote sensing. I work mainly with QGIS and I am training in Python to automate geomatics tasks. I also design field data collection forms that work on mobile.</p>
 <p>What drives me: using maps to answer real problems (water, flooding, sanitation, planning). I am looking for assignments and internships, in Togo and abroad.</p>
 
 <h2>Projects</h2>
@@ -68,7 +68,21 @@ footer{color:var(--mut);font-size:.85rem;margin-top:40px}
 </div>
 
 <div class="card">
-<h3>3. Sanitation and waste management <span style="font-weight:normal;color:var(--mut)">(in preparation)</span></h3>
+<h3>3. Field data collection: survey form for local businesses</h3>
+<p class="sub" style="margin:0 0 6px">A form organized into four groups:</p>
+<ul class="tags" style="margin-bottom:10px"><li>Identification · Characteristics · Management and contact · Documentation</li></ul>
+<p class="sub" style="margin:0 0 6px">16 input fields:</p>
+<ul class="tags"><li>id</li><li>nom</li><li>categorie</li><li>sous_categorie</li><li>telephone</li><li>site_web</li><li>courriel</li><li>type</li><li>statut</li><li>existence</li><li>etat</li><li>activite</li><li>responsable</li><li>telephone_responsable</li><li>photo</li><li>observation</li></ul>
+<dl>
+<dt>Problem</dt><dd>List the businesses of a municipality in a clear and uniform way, with information that is easy to enter in the field.</dd>
+<dt>Method</dt><dd>Creating a “Businesses” layer in QGIS with 16 fields, then building the data entry form with the drag-and-drop attribute form, organized into four groups. Choice lists limit entry errors, and a photo field documents each business.</dd>
+<dt>Result</dt><dd>A structured form designed for fast, consistent data entry in the field, including on mobile.</dd>
+<dt>Tools</dt><dd>QGIS (vector layer, attribute form), mobile data collection</dd>
+</dl>
+</div>
+
+<div class="card">
+<h3>4. Sanitation and waste management <span style="font-weight:normal;color:var(--mut)">(in preparation)</span></h3>
 <dl>
 <dt>Goal</dt><dd>Map access to waste collection and sanitation points in Lomé and identify underserved areas.</dd>
 <dt>Status</dt><dd>Online data for Lomé is very limited. The map will be added once the dataset of points is built.</dd>
@@ -77,7 +91,12 @@ footer{color:var(--mut);font-size:.85rem;margin-top:40px}
 
 <h2>Skills</h2>
 <ul class="tags">
-<li>QGIS</li><li>Remote sensing (Landsat, NDVI)</li><li>Cartography</li><li>Python (QGIS, GDAL)</li><li>GeoServer</li><li>GeoNode</li><li>Lizmap</li><li>Field data collection</li><li>Project management</li>
+<li>QGIS</li><li>Remote sensing (Landsat, NDVI)</li><li>Cartography</li><li>Python (QGIS, GDAL)</li><li>GeoServer</li><li>GeoNode</li><li>Lizmap / LizPack</li><li>Field data collection and forms (QGIS, QField)</li><li>Project management</li>
+</ul>
+
+<h2>Experience</h2>
+<ul>
+<li><strong>Geomatics analyst and programmer intern</strong>, DKOM GROUP (Geodata department): three-month internship (August to October 2026), then two months as a department employee. Built web maps with LizPack and Lizmap and collected field data with QField.</li>
 </ul>
 
 <h2>Education and training</h2>
